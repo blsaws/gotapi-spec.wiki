@@ -1,6 +1,6 @@
 |Work Item|Name|Approved|WID Presentation|
 |:-----------|:------------|:------------|:------------|
-|WID W0293|Generic Open Terminal API Framework (GotAPI 1.0)|2013-12-23|[OMA-WID_0293](http://member.openmobilealliance.org/ftp/Public_documents/TP/Permanent_documents/OMA-WID_0293-GotAPI-V1_0-20131223-A.zip)|
+|WID W0293|Generic Open Terminal API Framework (GotAPI 1.0)|2013-12-23|[OMA-WID_0293](https://github.com/blsaws/gotapi/blob/gh-pages/contributions/OMA-WID_0293-GotAPI-V1_0-20131223-A.ppt)|
 
 |WID Supporters|WID Champion|IOP Champion|WG|Release|
 |:-----------|:------------|:------------|:------------|:------------|
