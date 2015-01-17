@@ -4,7 +4,7 @@ GotAPI is currently in Consistency Review. You can add comments to the specs bel
 
 |Specification|Type|
 |:----------|:----------|
-|[OMA-ER-GotAPI-V1_0-20150106-D](http://blsaws.github.io/gotapi/ER/)|Enabler Requirements Specification|
+|[OMA-ER-GotAPI-V1_0-20150106-D](http://blsaws.github.io/gotapi/ER/)|Enabler Release Specification|
 |[OMA-ETR-GotAPI-V1_0-20141206-D](blsaws.github.io/gotapi/ETR/OMA-ETR-GotAPI-V1_0-20141206-D.doc)|Enabler Test Requirements Specification|
 
 Child pages:
