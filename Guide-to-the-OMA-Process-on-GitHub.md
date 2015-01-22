@@ -1,0 +1,17 @@
+This page provides some guidance on ways that the OMA process and procedures can be supported on GitHub.
+
+# Work item initiation
+A repository called "Work Items" is created. Its readme will outline the procedures for work item creation, review, approval, and status reporting. Its wiki will contain one entry for each work item in the categories:
+* New Work Items
+* Current Work Items
+* Closed  Work Items
+
+Per  a template to be provided, work item wiki entries will created (named WIDnnnn "long name" ("short name")) contain all the essential information currently in the slide decks used by OMA, except that the only graphics needed are those illustrating the intended work.
+
+Work item reviews and comment resolutions will be documented using the issues tool for the Work Items repository. An issue will be created titled "(short name) Work Item Review", and all comments/resolutions (in general or specific terms) provided in response.
+
+Once the WID is approved, a repository will be created for the work item, and the WID published on a wiki page under the work item, either as a slide document or wiki page (preferred). See [GotAPI](https://github.com/blsaws/gotapi/wiki/Work-Item-Description) for an example.
+
+A work item status wiki page will also be created, and contain key information (current, actual, proposed dates etc) from the current WISPR tool. See [GotAPI](https://github.com/blsaws/gotapi/wiki/Work-Item-Status) for an example.
+
+# 
