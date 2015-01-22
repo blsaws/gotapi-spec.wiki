@@ -34,8 +34,13 @@ Notes:
 (1) Only one document of this type is expected per project.
 
 # Issues and Change Requests
-The issues tool will be used to initiated discussions on issues and change requests (CRs). CRs can:
+The issues tool will be used to initiated discussions on issues and change requests (CRs), named similarly to the current document-based CR convention (name reservation system is TBD). CRs can:
 * contain a short description of the desired change directly in the issue post
 * reference a CR document posted to a "CR" subfolder of the document under review (name reservation system is TBD)
 * be issued as pull requests from cloned repositories
+
+Open issue: how to avoid needing to clone the entire project repository (with all documents), just to issue pull-request based CRs).
+
+# Document Reviews
+The issues tool will be used to initiate and record the progress of document reviews. 
 
