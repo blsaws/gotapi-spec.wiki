@@ -19,6 +19,7 @@ Projects may include various document types, e.g. specifications, presentations,
 
 |Folder|Description|Folder Naming Convention|
 |:--|:--|:--|
+|Contributions|General contributions to the project|Files are named per the current OMA document convention (name reservation system is TBD)|
 |ER|Combined Enabler Release Specification|Simply "ER" (1)|
 |ERELD|Enabler Release Description|Simply "ERELD" (1)|
 |RD|Requirement Document|Simply "RD" (1)|
@@ -32,4 +33,9 @@ Projects may include various document types, e.g. specifications, presentations,
 Notes:
 (1) Only one document of this type is expected per project.
 
- 
+# Issues and Change Requests
+The issues tool will be used to initiated discussions on issues and change requests (CRs). CRs can:
+* contain a short description of the desired change directly in the issue post
+* reference a CR document posted to a "CR" subfolder of the document under review (name reservation system is TBD)
+* be issued as pull requests from cloned repositories
+
